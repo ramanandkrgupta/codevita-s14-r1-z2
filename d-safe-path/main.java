@@ -5,7 +5,7 @@ import java.util.HashMap;
 import java.util.List;
 import java.util.Map;
 
-public class main {
+public class Main {
 
   private static final int[] ROW_DELTAS = { -1, 1, 0, 0 };
   private static final int[] COL_DELTAS = { 0, 0, -1, 1 };

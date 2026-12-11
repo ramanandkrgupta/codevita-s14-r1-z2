@@ -1,6 +1,6 @@
 import java.util.*;
 
-public class main {
+public class Main {
 
     static class Command {
         String type, id;
