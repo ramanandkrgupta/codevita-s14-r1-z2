@@ -185,7 +185,7 @@ public class Main {
                 tr.entryTrack = tr.startTrack;
             }
         }
-        if (q == null || dist[q.pos] == Integer.MAX_VALUE) { System.out.println(-1); return; }
+        if (q == null || dist[q.pos] == Integer.MAX_VALUE) { System.out.print(-1); return; }
 
         released = new boolean[P];
         int time = 0;
@@ -233,7 +233,7 @@ public class Main {
                 }
             }
         }
-        System.out.println(q.platform + "P-" + (q.arrival - q.minTime) + "sec");
+        System.out.print(q.platform + "P-" + (q.arrival - q.minTime) + "sec");
     }
 
     static int chooseNext(Train tr) {
